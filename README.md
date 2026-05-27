@@ -1,1 +1,0 @@
-# Manoj-embedded-hw-assessment
